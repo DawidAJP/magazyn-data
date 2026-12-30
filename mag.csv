@@ -1,6 +1,6 @@
 ﻿Kod;Nazwa;Cena;C. zakupu-PLN;Stan zasobów;Ilość;Jm;Typ;Ilość dostępna;Ilość minimalna;ZDJĘCIE (Atrybut);Rezerwacje;Braki;Zamówienia;Wartość-PLN
 ADAPTER DO OTWORNIC WURTH;Adapter do otwornic Wurth;64,32;53,60;Stan towaru powyżej ilości minimalnej;2,00;SZT;TP;2,00;0,00;;0,00;0,00;0,00;128,64
-TOSOT TMV-450WM/E-X;Agregat Modular TOSOT TMV-450WM/E-X;15 805,46;14 368,60;Stan towaru powyżej ilości minimalnej;1,00;SZT;TP;1,00;0,00;;0,00;0,00;0,00;69 956,55
+TOSOT TMV-450WM/E-X;Agregat Modular TOSOT TMV-450WM/E-X;15 805,46;14 368,60;Stan towaru powyżej ilości minimalnej;1,00;SZT;TP;1,00;0,00;;0,00;0,00;0,00;70 038,73
 TOSOTTMV-Q280WM/B-X;Agregat modułowy TOSOT TMV-Q280WM/B-X jedn.zew. TMV5 Heat Recovery;15 000,00;4 751,34;Stan towaru powyżej ilości minimalnej;2,00;Szt.;TP;2,00;0,00;;0,00;0,00;0,00;30 000,00
 TOSOTTMV-Q335WM/E-X;Agregat modułowy TOSOT TMV-Q335WM/E-X  jedn.zew. TMV5 Heat Recovery;7 590,00;5 556,09;Stan towaru powyżej ilości minimalnej;3,00;Szt.;TP;3,00;0,00;;0,00;0,00;0,00;22 770,00
 TOSOTTMV-Q450WM/B-X;Agregat modułowy TOSOT TMV-Q450WM/B-X jedn.zew. TMV5 Heat Recovery;7 408,40;6 200,00;Stan towaru powyżej ilości minimalnej;4,00;Szt.;TP;4,00;0,00;;0,00;0,00;0,00;29 633,60
@@ -10,7 +10,7 @@ AN-4-295X295 (CN);Anemostat kwadratowy czterostronny AN-4-295x295;37,80;0,01;Sta
 AN-4-370X370;Anemostat kwadratowy czterostronny AN-4-370x370;47,94;39,95;Stan towaru powyżej ilości minimalnej;33,00;SZT;TP;33,00;14,50;Anemostat AN-4.jpg;0,00;0,00;0,00;1 582,02
 AN-4-445X445;Anemostat kwadratowy czterostronny AN-4-445x445;62,88;52,40;Stan towaru powyżej ilości minimalnej;29,00;SZT;TP;29,00;18,50;Anemostat AN-4.jpg;0,00;0,00;0,00;1 823,52
 AN-4-520X520;Anemostat kwadratowy czterostronny AN-4-520x520;75,48;62,90;Stan towaru powyżej ilości minimalnej;45,00;SZT;TP;45,00;5,00;Anemostat AN-4.jpg;0,00;0,00;0,00;3 396,60
-AN-4-595-595;Anemostat kwadratowy czterostronny AN-4-595x595;81,60;53,60;Stan towaru powyżej ilości minimalnej;70,00;SZT;TP;70,00;5,00;Anemostat AN-4.jpg;0,00;0,00;0,00;5 712,00
+AN-4-595-595;Anemostat kwadratowy czterostronny AN-4-595x595;78,00;53,60;Stan towaru powyżej ilości minimalnej;67,00;SZT;TP;67,00;5,00;Anemostat AN-4.jpg;0,00;0,00;0,00;5 226,00
 SWC-300/8;Anemostat kwadratowy wirowy SWC-300/8;30,00;25,00;Stan towaru powyżej ilości minimalnej;16,00;SZT;TP;16,00;0,00;;0,00;0,00;20,00;480,00
 SWC-400/16 (CN);Anemostat kwadratowy wirowy SWC-400/16;58,59;0,01;Stan towaru powyżej ilości minimalnej;232,00;SZT;TP;232,00;0,00;Anemostat wirowy z czarnymi lamelkami.png;0,00;0,00;0,00;13 592,88
 SWC-500/24 (CN);Anemostat kwadratowy wirowy SWC-500/24;63,00;0,01;Stan towaru powyżej ilości minimalnej;182,00;SZT;TP;182,00;0,00;Anemostat wirowy z czarnymi lamelkami.png;0,00;0,00;0,00;11 466,00
@@ -27,7 +27,7 @@ AO-300 (CN);Anemostat okrągły AO-300;33,66;0,01;Stan towaru powyżej ilości m
 ANEMOSTAT PANELOWY BIAŁY 125;Anemostat panelowy biały fi 125;35,41;30,79;Stan towaru powyżej ilości minimalnej;2,00;SZT;TP;2,00;0,00;Anemostat panelowy biały.jpg;0,00;0,00;0,00;70,82
 ANEMOSTAT PANELOWY CZARNY 125;Anemostat panelowy czarny fi 125;42,86;35,72;Stan towaru powyżej ilości minimalnej;5,00;SZT;TP;5,00;1,00;Anemostat panelowy czarny.jpg;0,00;0,00;0,00;214,30
 BATERIA AA 1,5;Bateria Alkaiczna AA Mignon LR6 1,5V;2,17;1,89;Stan towaru powyżej ilości minimalnej;50,00;SZT;TP;50,00;0,00;;0,00;0,00;0,00;108,50
-BATERIA AAA 1,5;Bateria Alkaiczna AAA Mikro LR03 1,5V;7,53;1,80;Stan towaru powyżej ilości minimalnej;50,00;SZT;TP;50,00;0,00;;0,00;0,00;0,00;376,50
+BATERIA AAA 1,5;Bateria Alkaiczna AAA Mikro LR03 1,5V;2,07;1,80;Stan towaru powyżej ilości minimalnej;50,00;SZT;TP;50,00;0,00;;0,00;0,00;0,00;103,50
 BITPH2FISCHER;BESSTO Bit PH2 Fischer (10szt) - krzyżowy;27,95;23,64;Stan towaru powyżej ilości minimalnej;9,00;SZT;TP;9,00;0,00;;0,00;0,00;0,00;251,55
 KLUCZ PŁASKO-OCZKOWY Z GRZECHOTKĄ 10MM;BESSTO Klucz płasko-oczkowy z grzechotką 10mm;16,37;13,64;Stan towaru powyżej ilości minimalnej;5,00;SZT;TP;5,00;0,00;;0,00;0,00;10,00;81,85
 KLUCZ PŁASKO-OCZKOWY Z GRZECHOTKĄ 13MM;BESSTO Klucz płasko-oczkowy z grzechotką 13mm;20,28;16,90;Stan towaru powyżej ilości minimalnej;8,00;SZT;TP;8,00;0,00;;0,00;0,00;0,00;162,24
@@ -88,7 +88,7 @@ CZW-315/200;Czwórnik 315/200;42,07;0,01;Stan towaru powyżej ilości minimalnej
 CZW-400/250;Czwórnik CZW-400/250;129,89;0,01;Stan towaru powyżej ilości minimalnej;1,00;SZT;TP;1,00;0,00;;0,00;0,00;0,00;129,89
 DS-100;Dekiel DS-100;5,21;0,01;Stan towaru powyżej ilości minimalnej;85,00;SZT;TP;85,00;8,00;Dekiel tłoczony.jpg;0,00;0,00;20,00;442,85
 DS-125;Dekiel DS-125;3,31;2,00;Stan towaru powyżej ilości minimalnej;66,00;SZT;TP;66,00;39,50;Dekiel tłoczony.jpg;0,00;0,00;210,00;218,46
-DS-160;Dekiel DS-160;4,61;2,68;Stan towaru powyżej ilości minimalnej;65,00;SZT;TP;65,00;23,50;Dekiel tłoczony.jpg;0,00;0,00;30,00;299,65
+DS-160;Dekiel DS-160;4,61;2,68;Stan towaru powyżej ilości minimalnej;59,00;SZT;TP;59,00;23,50;Dekiel tłoczony.jpg;0,00;0,00;30,00;271,99
 DS-200;Dekiel DS-200;4,99;3,80;Stan towaru powyżej ilości minimalnej;60,00;SZT;TP;60,00;42,50;Dekiel tłoczony.jpg;0,00;0,00;270,00;299,40
 DS-250;Dekiel DS-250;6,72;5,60;Stan towaru powyżej ilości minimalnej;40,00;SZT;TP;40,00;19,50;Dekiel tłoczony.jpg;0,00;0,00;157,00;268,80
 DS-315;Dekiel DS-315;10,86;8,00;Stan towaru powyżej ilości minimalnej;7,00;SZT;TP;7,00;5,50;Dekiel tłoczony.jpg;0,00;0,00;35,00;76,02
@@ -128,7 +128,7 @@ GWOŹDZIE N-63/GZPMI;Gwoździe do zgrzewarki GZPMI 63mm (1000szt) izolowane;269,
 GWOŹDZIE N-80/GZPMI;Gwoździe do zgrzewarki GZPMI 80mm (1000szt) izolowane;332,64;289,25;Stan towaru powyżej ilości minimalnej;2,00;opk;TP;2,00;0,50;;0,00;0,00;0,00;665,28
 GWOŹDZIE PIERŚCIENIOWE 4,5X125;Gwoździe pierścieniowe 4.5x125 (5kg / 313 szt);17,00;14,33;Stan towaru powyżej ilości minimalnej;25,00;kg;TP;25,00;13,00;;0,00;0,00;165,00;425,00
 TOSOTNRZ16G/A-S;Hot Water Converter TOSOT NRZ16G/A-S;417,92;379,93;Stan towaru powyżej ilości minimalnej;1,00;Szt.;TP;1,00;0,00;;0,00;0,00;0,00;417,92
-STOPA INTERFOOT 330X330;INTERFOOT stopa kwadratowa 330x330;63,91;54,00;Stan towaru powyżej ilości minimalnej;9,00;SZT;TP;9,00;2,00;;0,00;0,00;30,00;575,19
+STOPA INTERFOOT 330X330;INTERFOOT stopa kwadratowa 330x330;63,91;54,00;Stan towaru powyżej ilości minimalnej;4,00;SZT;TP;4,00;2,00;;0,00;0,00;30,00;255,64
 STOPA LINIOWA AL 250X60MM;INTERFOOT Stopa liniowa AL 250x60mm;36,60;30,50;Stan towaru powyżej ilości minimalnej;39,00;SZT;TP;39,00;0,00;;0,00;0,00;0,00;1 427,40
 STOPA LINIOWA AL 410X60MM;INTERFOOT Stopa liniowa AL 410x60mm;45,00;37,50;Stan towaru powyżej ilości minimalnej;17,00;SZT;TP;17,00;0,00;;0,00;0,00;0,00;765,00
 STOPA LINIOWA AL 600X90MM;INTERFOOT Stopa liniowa AL 600x90mm;60,94;48,75;Stan towaru poniżej ilości minimalnej;1,00;SZT;TP;1,00;3,00;;0,00;0,00;8,00;60,94
@@ -186,7 +186,7 @@ WŚO-125 N (P);Kanał ścięty okrągły (wyrzutnia/czerpnia) osiatkowany fi 125
 WŚO-160 N (P);Kanał ścięty okrągły (wyrzutnia/czerpnia) osiatkowany fi 160 N (prod);41,75;3,73;Stan towaru powyżej ilości minimalnej;10,00;SZT;TZ;10,00;0,00;Wyrzutnia ścięta.png;0,00;0,00;0,00;417,50
 WŚO-200 N (P);Kanał ścięty okrągły (wyrzutnia/czerpnia) osiatkowany fi 200 N (prod);45,17;5,41;Stan towaru powyżej ilości minimalnej;1,00;SZT;TZ;1,00;0,00;;0,00;0,00;1,00;45,17
 WŚO-250 N (P);Kanał ścięty okrągły (wyrzutnia/czerpnia) osiatkowany fi 250 N (prod);54,65;7,98;Stan towaru powyżej ilości minimalnej;11,00;SZT;TZ;11,00;0,00;;0,00;0,00;1,00;601,15
-WŚO-315 N (P);Kanał ścięty okrągły (wyrzutnia/czerpnia) osiatkowany fi 315 N (prod);64,89;12,89;Stan towaru powyżej ilości minimalnej;8,00;SZT;TZ;8,00;0,00;;0,00;0,00;0,00;519,12
+WŚO-315 N (P);Kanał ścięty okrągły (wyrzutnia/czerpnia) osiatkowany fi 315 N (prod);64,89;12,89;Stan towaru powyżej ilości minimalnej;7,00;SZT;TZ;7,00;0,00;;0,00;0,00;0,00;454,23
 WŚO-450 N (P);Kanał ścięty okrągły (wyrzutnia/czerpnia) osiatkowany fi 450 N (prod);99,96;15,26;Stan towaru powyżej ilości minimalnej;1,00;SZT;TZ;1,00;0,00;;0,00;0,00;0,00;99,96
 KPP-A-Z;Kanał wentylacyjny prostokątny o boku do 1000 mm;52,90;50,00;Stan towaru poniżej ilości minimalnej;69,00;m.kw;TP;69,00;589,61;;0,00;0,00;0,00;3 650,10
 01DT-1QN;Kanałowy pasywny czujnik temperatury Belimo 01DT-1QN;0,00;83,62;Usługa;0,00;SZT;UP;0,00;0,00;;0,00;0,00;0,00;0,00
@@ -195,7 +195,7 @@ KASK WURTH ZÓŁTY;Kask ochronny żółty Wurth;50,60;44,00;Stan towaru powyżej
 KĄTOWNIK KONS.NZM BUP 21/41;Kątownik kons.nzm BUP 21/41 Walraven;9,61;8,74;Stan towaru poniżej ilości minimalnej;2,00;SZT;TP;2,00;6,00;;0,00;0,00;0,00;19,22
 KLAMRA KLQ20;Klamra KLQ-20;0,44;0,28;Stan towaru powyżej ilości minimalnej;16 881,00;SZT;TP;16 881,00;3 270,00;;0,00;0,00;15 000,00;7 427,64
 KLAMRA KLQ-20 INOX;Klamra KLQ-20 Ścisk do kanałów nierdzewnych;4,44;3,70;Stan towaru powyżej ilości minimalnej;29,00;Szt.;TP;29,00;0,00;;0,00;0,00;0,00;128,76
-CFDM-160 EIS 60;Klapa Ppoż EIS 60 CFDM.01 fi 160 (klapa motylkowa);83,35;69,46;Stan towaru powyżej ilości minimalnej;7,00;SZT;TP;7,00;0,00;Klapa p-poż CFDM.png;0,00;0,00;0,00;583,45
+CFDM-160 EIS 60;Klapa Ppoż EIS 60 CFDM.01 fi 160 (klapa motylkowa);83,35;69,46;Stan towaru powyżej ilości minimalnej;8,00;SZT;TP;8,00;0,00;Klapa p-poż CFDM.png;0,00;0,00;0,00;666,80
 KTS-O-S-250/WO;Klapa ppoż.  KTS-O-S-250-WO;287,28;252,91;Stan towaru powyżej ilości minimalnej;1,00;SZT;TP;1,00;0,00;;0,00;0,00;0,00;287,28
 FDA-BU-100-EIS 60;Klapa ppoż. FDA-BU-100-EIS-60;83,51;72,62;Stan towaru powyżej ilości minimalnej;44,00;SZT;TP;44,00;6,50;KLapa ppoż FDA-BU.png;0,00;0,00;0,00;3 674,44
 FDA-BU-125-EIS 60;Klapa ppoż. FDA-BU-125-EIS-60;88,86;77,27;Stan towaru powyżej ilości minimalnej;32,00;SZT;TP;32,00;5,50;KLapa ppoż FDA-BU.png;0,00;0,00;18,00;2 843,52
@@ -264,14 +264,14 @@ BP-100/90U;Kolano tłoczone BP-100/90 z uszczelką;11,76;9,80;Stan towaru powyż
 BP-125/15;Kolano tłoczone BP-125/15;16,92;11,75;Stan towaru powyżej ilości minimalnej;13,00;SZT;TP;13,00;0,00;;0,00;0,00;0,00;219,96
 BP-125/45;Kolano tłoczone BP-125/45;9,00;7,50;Stan towaru powyżej ilości minimalnej;50,00;SZT;TP;50,00;37,50;Kolano tłoczone 45.png;0,00;0,00;60,00;450,00
 BP-125/45 U;Kolano tłoczone BP-125/45 z uszczelką ;12,05;10,04;Stan towaru powyżej ilości minimalnej;15,00;SZT;TP;15,00;0,00;;0,00;0,00;0,00;180,75
-BP-125/90;Kolano tłoczone BP-125/90 ;10,08;8,40;Stan towaru poniżej ilości minimalnej;153,00;SZT;TP;153,00;162,50;Kolano tłoczone 90.png;0,00;0,00;273,00;1 542,24
+BP-125/90;Kolano tłoczone BP-125/90 ;10,08;8,40;Stan towaru poniżej ilości minimalnej;151,00;SZT;TP;151,00;162,50;Kolano tłoczone 90.png;0,00;0,00;273,00;1 522,08
 BP-125/90U;Kolano tłoczone BP-125/90 z uszczelką;13,13;10,94;Stan towaru powyżej ilości minimalnej;7,00;SZT;TP;7,00;3,00;Kolano tłoczone z uszczelką 90.png;0,00;0,00;0,00;91,91
-BP-160/45;Kolano tłoczone BP-160/45;11,40;9,50;Stan towaru powyżej ilości minimalnej;65,00;SZT;TP;65,00;15,00;Kolano tłoczone 45.png;0,00;0,00;110,00;741,00
+BP-160/45;Kolano tłoczone BP-160/45;11,40;9,50;Stan towaru powyżej ilości minimalnej;57,00;SZT;TP;57,00;15,00;Kolano tłoczone 45.png;0,00;0,00;110,00;649,80
 BP-160/45U;Kolano tłoczone BP-160/45  z uszczelką;14,83;12,36;Stan towaru powyżej ilości minimalnej;13,00;SZT;TP;13,00;5,00;Kolano tłoczone z uszczelką 45.JPG;0,00;0,00;0,00;192,79
-BP-160/90;Kolano tłoczone BP-160/90;14,88;12,40;Stan towaru poniżej ilości minimalnej;87,00;SZT;TP;87,00;159,50;Kolano tłoczone 90.png;0,00;0,00;310,00;1 294,56
+BP-160/90;Kolano tłoczone BP-160/90;14,88;12,40;Stan towaru poniżej ilości minimalnej;79,00;SZT;TP;79,00;159,50;Kolano tłoczone 90.png;0,00;0,00;310,00;1 175,52
 BP-200/45;Kolano tłoczone BP-200/45;16,08;12,50;Stan towaru powyżej ilości minimalnej;59,00;SZT;TP;59,00;37,50;Kolano tłoczone 45.png;0,00;0,00;154,00;948,72
 BP-200/45 U;Kolano tłoczone BP-200/45 z uszczelką;18,98;15,82;Stan towaru powyżej ilości minimalnej;13,00;SZT;TP;13,00;0,00;Kolano tłoczone z uszczelką 45.JPG;0,00;0,00;0,00;246,74
-BP-200/90;Kolano tłoczone BP-200/90;22,56;18,80;Stan towaru poniżej ilości minimalnej;44,00;SZT;TP;44,00;113,00;Kolano tłoczone 90.png;0,00;0,00;306,00;992,64
+BP-200/90;Kolano tłoczone BP-200/90;22,56;18,80;Stan towaru poniżej ilości minimalnej;28,00;SZT;TP;28,00;113,00;Kolano tłoczone 90.png;0,00;0,00;306,00;631,68
 BP-200/90 U;Kolano tłoczone BP-200/90 z uszczelką;26,54;22,12;Stan towaru powyżej ilości minimalnej;32,00;SZT;TZ;32,00;5,00;Kolano tłoczone z uszczelką 90.png;0,00;0,00;0,00;849,28
 BP-80/45;Kolano tłoczone BP-80/45;9,48;7,90;Stan towaru powyżej ilości minimalnej;64,00;SZT;TP;64,00;0,00;Kolano tłoczone 45.png;0,00;0,00;20,00;606,72
 BP-80/90;Kolano tłoczone BP-80/90;11,81;9,84;Stan towaru powyżej ilości minimalnej;71,00;SZT;TP;71,00;1,50;Kolano tłoczone 90.png;0,00;0,00;60,00;838,51
@@ -292,7 +292,7 @@ KOŁEKRAMOWY10X160;Kołek ramowy fi 10x160 (dybel z łbem sześciokątnym);2,20;
 KOŁEK RAMOWY 10X200;Kołek ramowy fi 10x200 (dybel z łbem sześciokątnym);4,50;3,75;Stan towaru powyżej ilości minimalnej;35,00;SZT;TP;35,00;12,50;;0,00;0,00;75,00;157,50
 KOŁEK RAMOWY 10X240;Kołek ramowy fi 10x240 (dybel z łbem sześciokątnym);5,08;4,23;Stan towaru powyżej ilości minimalnej;5,00;SZT;TP;5,00;4,00;;0,00;0,00;125,00;25,40
 KOŁEK RAMOWY 10X300;Kołek ramowy fi 10x300 (dybel z łbem sześciokątnym);9,25;7,71;Stan towaru powyżej ilości minimalnej;19,00;SZT;TP;19,00;3,00;;0,00;0,00;100,00;175,75
-KOŁEK10/50;Kołek rozporowy SX 10x50;0,50;0,38;Stan towaru powyżej ilości minimalnej;546,00;SZT;TP;546,00;0,00;;0,00;0,00;0,00;273,00
+KOŁEK10/50;Kołek rozporowy SX 10x50;0,50;0,38;Stan towaru powyżej ilości minimalnej;496,00;SZT;TP;496,00;0,00;;0,00;0,00;0,00;248,00
 KOŁEK 12/60;Kołek rozporowy SX 12x60;0,67;0,56;Stan towaru poniżej ilości minimalnej;193,00;SZT;TP;193,00;398,50;;0,00;0,00;869,00;129,31
 KOŁEK SHARK PRO 10X56;Kołek SHARK PRO 10x56 Wurth;0,48;0,40;Stan towaru powyżej ilości minimalnej;89,00;SZT;TP;89,00;0,00;;0,00;0,00;0,00;42,72
 KOŁEK SHARK TWIST 8X46;KOŁEK SHARK TWIST 8X46 Wurth;0,29;0,25;Stan towaru powyżej ilości minimalnej;200,00;SZT;TP;200,00;0,00;;0,00;0,00;0,00;58,00
@@ -334,7 +334,7 @@ KOTWAM10 T-FIX;Kotwa stalowa M10;0,66;0,43;Stan towaru powyżej ilości minimaln
 KOTWAM10 RAWL;Kotwa stalowa M10 Rawlplug;0,80;0,50;Stan towaru poniżej ilości minimalnej;672,00;SZT;TP;672,00;780,00;;0,00;0,00;1 781,00;537,60
 KOTWAM16STALOWA;Kotwa stalowa M16;4,01;3,34;Stan towaru powyżej ilości minimalnej;39,00;SZT;TP;39,00;0,00;;0,00;0,00;0,00;156,39
 KOTWM8STALOWA NICZ;Kotwa stalowa M8 niczuk;0,37;0,34;Stan towaru powyżej ilości minimalnej;50,00;SZT;TP;50,00;0,00;;0,00;0,00;0,00;18,50
-KOTWAM8 RAWL;Kotwa stalowa M8 Rawlplug;0,62;0,45;Stan towaru powyżej ilości minimalnej;781,00;SZT;TP;781,00;200,00;;0,00;0,00;4 410,00;484,22
+KOTWAM8 RAWL;Kotwa stalowa M8 Rawlplug;0,62;0,45;Stan towaru powyżej ilości minimalnej;681,00;SZT;TP;681,00;200,00;;0,00;0,00;4 410,00;422,22
 KOTWA WBIJANA M12X50;Kotwa wbijana M12x50 Walraven ;1,16;1,05;Stan towaru powyżej ilości minimalnej;514,00;SZT;TP;514,00;0,00;;0,00;0,00;1 200,00;596,24
 KOTWA WBIJANA M8X30;Kotwa wbijana M8x30 Walraven;0,60;0,46;Stan towaru powyżej ilości minimalnej;200,00;SZT;TP;200,00;0,00;;0,00;0,00;1 000,00;120,00
 STW-L-1414X1125 SO;Kratka STW-L-1414x1125 SO;622,21;541,05;Stan towaru powyżej ilości minimalnej;2,00;SZT;TP;2,00;0,00;;0,00;0,00;0,00;1 244,42
@@ -366,7 +366,7 @@ MIARA RECA 5M;Miara zwijana Reca 5m (metrówka);34,04;29,60;Stan towaru powyżej
 TOSOTTHLR8PD/NA-K;Mini Chiller TOSOT THLR8Pd/Na-K  jedn. zewn.;2 624,26;2 385,69;Stan towaru powyżej ilości minimalnej;1,00;Szt.;TP;1,00;0,00;;0,00;0,00;0,00;2 624,26
 MOCOWANIE SKRAPLACZA MS257;Mocowanie skraplacza MS 257;75,13;65,33;Stan towaru powyżej ilości minimalnej;21,00;SZT;TP;21,00;2,00;;0,00;0,00;0,00;1 577,73
 MOCOWANIE SKRAPLACZA MS630;Mocowanie skraplacza MS 630, z poprzeczką 800mm, ramkię 450mm;50,60;44,00;Stan towaru powyżej ilości minimalnej;3,00;SZT;TP;3,00;0,00;;0,00;0,00;0,00;151,80
-MOCOWANIE SKRAPLACZA MSH-450;Mocowanie skraplacza MSH-450mm;49,99;37,00;Stan towaru powyżej ilości minimalnej;26,00;SZT;TP;26,00;0,00;;0,00;0,00;0,00;1 299,74
+MOCOWANIE SKRAPLACZA MSH-450;Mocowanie skraplacza MSH-450mm;49,99;37,00;Stan towaru powyżej ilości minimalnej;25,00;SZT;TP;25,00;0,00;;0,00;0,00;0,00;1 249,75
 MOCOWANIE SKRAPLACZA MSH-550;Mocowanie skraplacza MSH-550mm;59,99;43,00;Stan towaru powyżej ilości minimalnej;11,00;SZT;TP;11,00;0,00;;0,00;0,00;0,00;659,89
 MOCOWANIE MSV 600/600;Mocowanie skraplacza spawane MSV 600/600 (kpl 2szt);107,41;83,00;Stan towaru powyżej ilości minimalnej;8,50;SZT;TP;8,50;1,50;;0,00;0,00;0,00;912,99
 MOCOWANIE MSV 800/800;Mocowanie skraplacza spawane MSV 800/800 (kpl 2szt.);140,89;104,00;Stan towaru powyżej ilości minimalnej;7,00;SZT;TP;7,00;0,00;;0,00;0,00;0,00;986,23
@@ -396,13 +396,13 @@ PS-160/125;Nakładka siodłowa PS-160/125;5,94;4,35;Stan towaru poniżej ilości
 PS-160/160 (CN);Nakładka siodłowa PS-160/160;6,98;0,01;Stan towaru powyżej ilości minimalnej;812,00;SZT;TP;812,00;13,00;Nakładka siodłowa.jpg;0,00;0,00;2,00;5 667,76
 PS-160/80;Nakładka siodłowa PS-160/80;4,42;3,68;Stan towaru powyżej ilości minimalnej;58,00;SZT;TP;58,00;0,00;Nakładka siodłowa.jpg;0,00;0,00;0,00;256,36
 PS-200/100 (CN);Nakładka siodłowa PS-200/100;4,73;0,01;Stan towaru powyżej ilości minimalnej;382,00;SZT;TP;382,00;6,00;Nakładka siodłowa.jpg;0,00;0,00;0,00;1 806,86
-PS-200/125;Nakładka siodłowa PS-200/125;6,01;4,03;Stan towaru powyżej ilości minimalnej;226,00;SZT;TP;226,00;172,50;Nakładka siodłowa.jpg;0,00;0,00;469,00;1 358,26
+PS-200/125;Nakładka siodłowa PS-200/125;6,01;4,03;Stan towaru powyżej ilości minimalnej;226,00;SZT;TP;226,00;172,50;Nakładka siodłowa.jpg;0,00;0,00;573,00;1 358,26
 PS-200/160 (CN);Nakładka siodłowa PS-200/160;7,85;0,01;Stan towaru powyżej ilości minimalnej;1 632,00;SZT;TP;1 632,00;9,00;Nakładka siodłowa.jpg;0,00;0,00;15,00;12 811,20
 PS-200/200 (CN);Nakładka siodłowa PS-200/200;10,30;0,01;Stan towaru powyżej ilości minimalnej;1 545,00;SZT;TP;1 545,00;18,00;Nakładka siodłowa.jpg;0,00;0,00;7,00;15 913,50
 PS-200/250;Nakładka siodłowa PS-200/250 (na rurę 200, odejście 250);10,29;8,17;Stan towaru powyżej ilości minimalnej;3,00;SZT;TP;3,00;0,00;;0,00;0,00;0,00;30,87
 PS-200/80;Nakładka siodłowa PS-200/80;9,26;0,01;Stan towaru powyżej ilości minimalnej;18,00;SZT;TP;18,00;0,00;Nakładka siodłowa.jpg;0,00;0,00;0,00;166,68
 PS-250/100;Nakładka siodłowa PS-250/100;4,82;3,89;Stan towaru powyżej ilości minimalnej;18,00;SZT;TP;18,00;1,00;Nakładka siodłowa.jpg;0,00;0,00;55,00;86,76
-PS-250/125;Nakładka siodłowa PS-250/125;6,28;4,81;Stan towaru poniżej ilości minimalnej;107,00;SZT;TP;107,00;137,00;Nakładka siodłowa.jpg;0,00;0,00;440,00;671,96
+PS-250/125;Nakładka siodłowa PS-250/125;6,28;4,81;Stan towaru poniżej ilości minimalnej;107,00;SZT;TP;107,00;137,00;Nakładka siodłowa.jpg;0,00;0,00;540,00;671,96
 PS-250/160;Nakładka siodłowa PS-250/160;8,99;7,49;Stan towaru powyżej ilości minimalnej;26,00;SZT;TP;26,00;1,50;Nakładka siodłowa.jpg;0,00;0,00;56,00;233,74
 PS-250/200U;Nakładka siodłowa PS-250/200 z uszczelką;19,04;15,87;Stan towaru poniżej ilości minimalnej;17,00;SZT;TP;17,00;17,50;Nakładka siodłowa.jpg;0,00;0,00;0,00;323,68
 PS-250/250;Nakładka siodłowa PS-250/250;20,17;16,81;Stan towaru powyżej ilości minimalnej;5,00;SZT;TP;5,00;2,00;Nakładka siodłowa.jpg;0,00;0,00;10,00;100,85
@@ -440,7 +440,7 @@ NAKRĘTKAM10;Nakrętka M10 ocynk;7,74;5,80;Stan towaru powyżej ilości minimaln
 NAKRĘTKAM12;Nakrętka M12 ocynk;10,07;5,50;Stan towaru powyżej ilości minimalnej;8,30;kg;TP;8,30;0,00;;0,00;0,00;0,00;83,58
 NAKRĘTKA M12 WALRAVEN;Nakrętka M12 Walraven;0,20;0,19;Stan towaru powyżej ilości minimalnej;679,00;SZT;TP;679,00;0,00;;0,00;0,00;0,00;135,80
 NAKRĘTKAM6;Nakrętka M6 ocynk;10,20;0,01;Stan towaru powyżej ilości minimalnej;34,60;kg;TP;34,60;0,00;;0,00;0,00;7,00;352,92
-NAKRĘTKAM8;Nakrętka M8 ocynk;7,80;5,80;Stan towaru powyżej ilości minimalnej;53,60;kg;TP;53,60;48,85;;0,00;0,00;300,00;418,08
+NAKRĘTKAM8;Nakrętka M8 ocynk;7,80;5,80;Stan towaru powyżej ilości minimalnej;52,80;kg;TP;52,80;48,85;;0,00;0,00;300,00;411,84
 NAKRĘTKA M8 Z WKŁADKĄ;Nakrętka m8 z wkładką poliamidową;0,05;0,04;Stan towaru powyżej ilości minimalnej;3 600,00;SZT;TP;3 600,00;0,00;;0,00;0,00;0,00;180,00
 NICZUKNAKRETKASKOŚM10;Nakrętka skośna M10 do profili A, C Niczuk;0,58;0,53;Stan towaru powyżej ilości minimalnej;47,00;SZT;TP;47,00;0,00;;0,00;0,00;0,00;27,26
 NAKRĘTKA S M10;Nakrętka ślizgowa S M10 Interfix (41mm);0,90;0,72;Stan towaru poniżej ilości minimalnej;400,00;SZT;TP;400,00;660,00;;0,00;0,00;1 144,00;360,00
@@ -487,11 +487,11 @@ NITZRYWALNY 4/6;Nit zrywalny 4/6;22,68;17,90;Stan towaru powyżej ilości minima
 NÓŻ160 + OSTRZA WURTH;Nóż tapicerski + ostrza Wurth;27,37;23,70;Stan towaru powyżej ilości minimalnej;12,00;SZT;TP;12,00;2,00;;0,00;0,00;10,00;328,44
 NÓŻ160 WURTH;Nóż tapicerski Wurth;11,73;10,20;Stan towaru powyżej ilości minimalnej;10,00;SZT;TP;10,00;2,00;;0,00;0,00;20,00;117,30
 NM 100-Z;Nypel fi 100 mm;2,14;1,30;Stan towaru powyżej ilości minimalnej;75,00;SZT;TP;75,00;42,50;Nypel.jpg;0,00;0,00;880,00;160,50
-NM 125-Z;Nypel fi 125 mm;2,36;1,56;Stan towaru powyżej ilości minimalnej;228,00;SZT;TP;228,00;214,00;Nypel.jpg;0,00;0,00;2 989,00;538,08
+NM 125-Z;Nypel fi 125 mm;2,36;1,56;Stan towaru poniżej ilości minimalnej;213,00;SZT;TP;213,00;214,00;Nypel.jpg;0,00;0,00;2 989,00;502,68
 NM 125-U;Nypel fi 125 mm z uszczelką;3,96;3,30;Stan towaru powyżej ilości minimalnej;29,00;SZT;TP;29,00;0,00;;0,00;0,00;40,00;114,84
-NM 160-Z;Nypel fi 160 mm;3,80;1,99;Stan towaru powyżej ilości minimalnej;186,00;SZT;TP;186,00;148,50;Nypel.jpg;0,00;0,00;2 880,00;706,80
+NM 160-Z;Nypel fi 160 mm;3,80;1,99;Stan towaru powyżej ilości minimalnej;182,00;SZT;TP;182,00;148,50;Nypel.jpg;0,00;0,00;2 880,00;691,60
 NM 160-U;Nypel fi 160 mm z uszczelką;6,41;5,34;Stan towaru powyżej ilości minimalnej;13,00;SZT;TP;13,00;0,00;;0,00;0,00;0,00;83,33
-NM 200-Z;Nypel fi 200 mm;5,05;2,26;Stan towaru powyżej ilości minimalnej;720,00;SZT;TZ;720,00;0,00;Nypel.jpg;0,00;0,00;680,00;3 636,00
+NM 200-Z;Nypel fi 200 mm;5,05;2,26;Stan towaru powyżej ilości minimalnej;710,00;SZT;TZ;710,00;0,00;Nypel.jpg;0,00;0,00;680,00;3 585,50
 NM 200-U;Nypel fi 200 mm z uszczelką;7,37;6,14;Stan towaru powyżej ilości minimalnej;15,00;SZT;TZ;15,00;0,00;;0,00;0,00;0,00;110,55
 NM 225-Z (P);Nypel fi 225 mm (P);8,14;0,04;Stan towaru powyżej ilości minimalnej;28,00;SZT;TZ;28,00;0,00;;0,00;0,00;0,00;227,92
 NM 250-Z (P);Nypel fi 250 mm (P);5,14;0,05;Stan towaru powyżej ilości minimalnej;25,00;SZT;TZ;25,00;0,00;;0,00;0,00;0,00;128,50
@@ -525,16 +525,16 @@ OBEJMA FI 355 WALRAVEN;Obejma fi 355 Walraven;8,36;0,01;Stan towaru powyżej ilo
 OBEJMA FI 400 WALRAVEN;Obejma fi 400 Walraven;9,16;0,01;Stan towaru powyżej ilości minimalnej;59,00;SZT;TP;59,00;3,00;;0,00;0,00;30,00;540,44
 OBEJMA FI 500 WALRAVEN;Obejma fi 500 Walraven;25,22;0,01;Stan towaru powyżej ilości minimalnej;4,00;SZT;TP;4,00;0,00;;0,00;0,00;0,00;100,88
 OBEJMA FI 630 WALRAVEN;Obejma fi 630 Walraven;33,45;31,78;Stan towaru powyżej ilości minimalnej;2,00;SZT;TP;2,00;0,00;;0,00;0,00;0,00;66,90
-OWMG-100;Obejma wentylacyjna z gumą OWMG-100;2,06;1,72;Stan towaru powyżej ilości minimalnej;102,00;SZT;TP;102,00;0,00;;0,00;0,00;400,00;210,12
+OWMG-100;Obejma wentylacyjna z gumą OWMG-100;2,06;1,72;Stan towaru powyżej ilości minimalnej;102,00;SZT;TP;102,00;0,00;;0,00;0,00;800,00;210,12
 OWMG-125;Obejma wentylacyjna z gumą OWMG-125;2,30;1,98;Stan towaru poniżej ilości minimalnej;321,00;SZT;TP;321,00;549,00;;0,00;0,00;4 320,00;738,30
 OWMG-125 WZM;Obejma wentylacyjna z gumą OWMG-125 wzmocniona;5,66;4,92;Stan towaru poniżej ilości minimalnej;25,00;SZT;TP;25,00;481,00;;0,00;0,00;0,00;141,50
 OWMG-150;Obejma wentylacyjna z gumą OWMG-150;3,35;2,79;Stan towaru powyżej ilości minimalnej;20,00;SZT;TP;20,00;0,00;;0,00;0,00;0,00;67,00
 OWMG-160;Obejma wentylacyjna z gumą OWMG-160;2,72;2,04;Stan towaru powyżej ilości minimalnej;444,00;SZT;TP;444,00;397,00;;0,00;0,00;3 700,00;1 207,68
 OWMG-160 WZM;Obejma wentylacyjna z gumą OWMG-160 wzmocniona;7,26;6,31;Stan towaru poniżej ilości minimalnej;25,00;SZT;TP;25,00;481,00;;0,00;0,00;0,00;181,50
-OWMG-200;Obejma wentylacyjna z gumą OWMG-200;3,24;2,40;Stan towaru poniżej ilości minimalnej;105,00;SZT;TP;105,00;481,00;;0,00;0,00;2 850,00;340,20
+OWMG-200;Obejma wentylacyjna z gumą OWMG-200;3,24;2,40;Stan towaru poniżej ilości minimalnej;105,00;SZT;TP;105,00;481,00;;0,00;0,00;3 150,00;340,20
 OWMG-200 WZM;Obejma wentylacyjna z gumą OWMG-200 wzmocniona ;8,20;7,13;Stan towaru poniżej ilości minimalnej;210,00;SZT;TP;210,00;481,00;;0,00;0,00;0,00;1 722,00
 OWMG-224;Obejma wentylacyjna z gumą OWMG-225;5,83;4,20;Stan towaru powyżej ilości minimalnej;1,00;SZT;TP;1,00;0,00;;0,00;0,00;0,00;5,83
-OWMG-250;Obejma wentylacyjna z gumą OWMG-250;4,35;3,01;Stan towaru poniżej ilości minimalnej;110,00;SZT;TP;110,00;151,00;;0,00;0,00;240,00;478,50
+OWMG-250;Obejma wentylacyjna z gumą OWMG-250;4,35;3,01;Stan towaru poniżej ilości minimalnej;110,00;SZT;TP;110,00;151,00;;0,00;0,00;480,00;478,50
 OWMG-315;Obejma wentylacyjna z gumą OWMG-315;5,11;4,26;Stan towaru powyżej ilości minimalnej;103,00;SZT;TP;103,00;79,00;;0,00;0,00;200,00;526,33
 OWMG-400;Obejma wentylacyjna z gumą OWMG-400;9,07;4,67;Stan towaru powyżej ilości minimalnej;126,00;SZT;TP;126,00;7,00;;0,00;0,00;0,00;1 142,82
 OWMG-500;Obejma wentylacyjna z gumą OWMG-500;14,20;10,50;Stan towaru powyżej ilości minimalnej;16,00;SZT;TP;16,00;0,00;;0,00;0,00;0,00;227,20
@@ -558,12 +558,12 @@ OKULARY OCHRONNE ZE SZNURKIEM WURTH;Okulary ochronne ze sznurkiem Wurth;21,85;19
 OKULARY OCHRONNE ZE SZNURKIEM WURTH PRZYCIEMNIANE;Okulary ochronne ze sznurkiem Wurth przyciemniane;21,85;19,65;Stan towaru powyżej ilości minimalnej;11,00;SZT;TP;11,00;0,50;Okulary ochronne przyciemniane.JPG;0,00;0,00;0,00;240,35
 OKULARY WURTH WYGINANE;Okulary Wurth wyginane ;23,58;10,75;Stan towaru powyżej ilości minimalnej;5,00;SZT;TP;5,00;1,50;Okulary wurth bezbarwne.jpeg;0,00;0,00;13,00;117,90
 OPASKA200/3,6;Opaska kablowa 200/3.6 (100szt);10,57;5,60;Stan towaru powyżej ilości minimalnej;5,00;opk;TP;5,00;0,00;;0,00;0,00;0,00;52,85
-OPASKA CZARNA 2.5X200 WURTH;Opaska kablowa czarna  2,5x200;9,20;8,00;Stan towaru powyżej ilości minimalnej;2,00;opk;TP;2,00;0,00;;0,00;0,00;2,00;18,40
+OPASKA CZARNA 2.5X200 WURTH;Opaska kablowa czarna  2,5x200;9,20;8,00;Stan towaru powyżej ilości minimalnej;1,00;opk;TP;1,00;0,00;;0,00;0,00;2,00;9,20
 OPASKA CZARNA 3.6X280 WURTH;Opaska kablowa czarna 3,6x280 Wurth;17,94;16,00;Stan towaru powyżej ilości minimalnej;1,00;opk;TP;1,00;0,00;;0,00;0,00;3,00;17,94
 OPASKA CZARNA 4.8X360 WURTH;Opaska kablowa czarna 4,8x360 Wurth;27,37;24,00;Stan towaru powyżej ilości minimalnej;2,00;opk;TP;2,00;0,00;;0,00;0,00;1,00;54,74
 OPASKA120/9;Opaska kablowa TK120x9, 1200mmx9,0mm (100szt);134,09;102,61;Stan towaru powyżej ilości minimalnej;11,00;opk;TP;11,00;0,50;;0,00;0,00;5,00;1 474,99
 OPASKA55/8;Opaska kablowa TK55x8, 550mmx8,0mm (100szt);48,07;36,79;Stan towaru powyżej ilości minimalnej;9,00;opk;TP;9,00;2,00;;0,00;0,00;5,00;432,63
-OPASKA80/9;Opaska kablowa TK90x9, 800mmx9,0mm (100szt);73,60;57,60;Stan towaru powyżej ilości minimalnej;14,00;opk;TP;14,00;4,00;;0,00;0,00;41,00;1 030,40
+OPASKA80/9;Opaska kablowa TK90x9, 800mmx9,0mm (100szt);73,60;57,60;Stan towaru powyżej ilości minimalnej;13,00;opk;TP;13,00;4,00;;0,00;0,00;41,00;956,80
 OPASKA ŁĄCZĄCA  PVC;Opaska łącząca do koryta PVC ODC 80;5,18;4,50;Stan towaru powyżej ilości minimalnej;20,00;SZT;TP;20,00;0,00;;0,00;0,00;20,00;103,60
 OPASŚLIMBĘBEN;Opaska ślimakowa w taśmie PES na bebnie (30m);63,80;34,00;Stan towaru powyżej ilości minimalnej;9,00;SZT;TP;9,00;0,00;;0,00;0,00;0,00;574,20
 OSTRZA 18MM WURTH;Ostrza łamane 18mm Wurth 1szt;2,07;1,80;Stan towaru powyżej ilości minimalnej;140,00;SZT;TP;140,00;20,50;;0,00;0,00;200,00;289,80
@@ -571,8 +571,8 @@ OSTRZA WYMIENNE GOLDFLEX;Ostrza łamane GOLDFLEX;4,56;3,28;Stan towaru powyżej 
 OSTRZA WYMIENNE RECA;Ostrza łamane Reca (10szt);19,99;15,99;Stan towaru powyżej ilości minimalnej;2,00;opk;TP;2,00;0,00;;0,00;0,00;0,00;39,98
 OTWORNICA 125MM WURTH;Otwornica 125mm Wurth;97,75;87,00;Stan towaru powyżej ilości minimalnej;1,00;SZT;TP;1,00;0,00;;0,00;0,00;0,00;97,75
 OTWORNICA 60MM WURTH;Otwornica 60mm Wurth;58,80;49,00;Stan towaru powyżej ilości minimalnej;1,00;SZT;TP;1,00;0,00;;0,00;0,00;0,00;58,80
-PALETA 120X100 VENTIA;Paleta 120x100 Ventia;25,00;25,00;Stan towaru powyżej ilości minimalnej;5,00;SZT;TP;5,00;0,00;;0,00;0,00;0,00;125,00
-PALETA 120X80 VENTIA;Paleta 120x80 Ventia;25,00;25,00;Stan towaru powyżej ilości minimalnej;12,00;SZT;TP;12,00;0,00;;0,00;0,00;0,00;300,00
+PALETA 120X100 VENTIA;Paleta 120x100 Ventia;25,00;25,00;Stan towaru powyżej ilości minimalnej;5,00;SZT;TP;5,00;0,00;;0,00;0,00;2,00;125,00
+PALETA 120X80 VENTIA;Paleta 120x80 Ventia;25,00;25,00;Stan towaru powyżej ilości minimalnej;12,00;SZT;TP;12,00;0,00;;0,00;0,00;1,00;300,00
 PARASOLKA FISCHER KD6;Parasolka Fischer KD6;2,05;1,55;Stan towaru powyżej ilości minimalnej;14,00;SZT;TP;14,00;0,00;;0,00;0,00;0,00;28,70
 PARASOLKA FISCHER KD8;Parasolka Fischer KD8;2,05;1,65;Stan towaru powyżej ilości minimalnej;41,00;SZT;TP;41,00;21,00;;0,00;0,00;23,00;84,05
 PARASOLKA FISCHER KDH8;Parasolka Fischer KDH8;2,98;2,48;Stan towaru powyżej ilości minimalnej;7,00;SZT;TP;7,00;0,00;;0,00;0,00;0,00;20,86
@@ -598,14 +598,13 @@ PODKŁADKA M10 1 X POSZ;Podkładka M10 1 x poszerzana;10,80;7,60;Stan towaru pow
 PODKŁADKA M10 2 X;Podkładka M10 2 x posz;10,80;7,90;Stan towaru powyżej ilości minimalnej;12,40;kg;TP;12,40;3,00;;0,00;0,00;0,00;133,92
 PODKŁADKA M12;Podkładka M12;7,64;0,01;Stan towaru powyżej ilości minimalnej;6,80;kg;TP;6,80;0,15;;0,00;0,00;5,50;51,95
 PODKŁADKA M6 1X;Podkładka M6 1xposzerzana;11,76;9,00;Stan towaru powyżej ilości minimalnej;2,70;kg;TP;2,70;0,00;;0,00;0,00;20,00;31,75
-PODKŁADKA M81X;Podkładka M8 1xposzerzana;9,54;7,60;Stan towaru powyżej ilości minimalnej;42,96;kg;TP;42,96;28,95;;0,00;0,00;230,00;409,84
+PODKŁADKA M81X;Podkładka M8 1xposzerzana;9,54;7,60;Stan towaru powyżej ilości minimalnej;41,96;kg;TP;41,96;28,95;;0,00;0,00;230,00;400,30
 PODKŁADKA M8 FI26 NICZUK;Podkładka M8 26mm Niczuk;0,13;0,12;Stan towaru powyżej ilości minimalnej;100,00;SZT;TP;100,00;0,00;;0,00;0,00;0,00;13,00
 PODKŁADKA M82X;Podkładka M8 2xposzerzana;10,32;7,95;Stan towaru powyżej ilości minimalnej;8,60;kg;TP;8,60;5,90;;0,00;0,00;0,00;88,75
 PODKŁADKA WM0-35 12.5/25MM WALRAVEN;Podkładka płaska WM0-35 12.5/25mm Walraven;0,22;0,20;Stan towaru powyżej ilości minimalnej;900,00;SZT;TP;900,00;0,00;;0,00;0,00;0,00;198,00
 PODKŁADKA WM0-35 BUP10.5/25MM WALRAVEN;Podkładka płaska WM0-35 BUP10.5/25mm Walraven;0,54;0,57;Stan towaru powyżej ilości minimalnej;144,00;SZT;TP;144,00;0,00;;0,00;0,00;200,00;77,76
 PODKŁADKA U 41/10;Podkładka U 41/10 INTERFIX;2,34;1,95;Stan towaru powyżej ilości minimalnej;380,00;SZT;TP;380,00;0,00;;0,00;0,00;100,00;889,20
 PODKŁADKA U BUP 9MM;Podkładka U BUP 9mm Walraven;2,42;1,38;Stan towaru powyżej ilości minimalnej;900,00;SZT;TP;900,00;0,00;;0,00;0,00;400,00;2 178,00
-BIG FOOT 330X330;Podpora dachowa BIG FOOT 330x330;145,00;131,99;Stan towaru powyżej ilości minimalnej;4,00;SZT;TP;4,00;0,00;;0,00;0,00;8,00;580,00
 NICZUK PODPORA Z IZOL. 300X300;Podpora dachowa uniwersalna z izolacją do profili MG, MF, MH 300x300 OC,OG Niczuk;125,26;108,92;Stan towaru powyżej ilości minimalnej;4,00;SZT;TP;4,00;0,00;;0,00;0,00;0,00;501,04
 PODSTAWA 324X324/L=400 FI100;Podstawa dachowa Aereco 324x324/L=400 fi100;81,25;65,00;Stan towaru powyżej ilości minimalnej;9,00;SZT;TP;9,00;0,00;;0,00;0,00;0,00;731,25
 PODSTAWA 324X324/L=400 FI125;Podstawa dachowa Aereco 324x324/L=400 fi125;81,25;0,01;Stan towaru powyżej ilości minimalnej;28,00;SZT;TP;28,00;3,00;;0,00;0,00;0,00;2 275,00
@@ -631,7 +630,7 @@ INTERFIX 30X20X1,5 L-3000;Profil montażowy perforowany 30x20x1,5 L-3000;7,63;5,
 INTERFIX 30X30X1,5 L-3000;Profil montażowy perforowany 30x30x1,5 L-3000;9,62;6,80;Stan towaru powyżej ilości minimalnej;510,00;mb;TP;510,00;228,00;;0,00;0,00;810,00;4 906,20
 PREFIX 30X30X1,5 L-3000 PREFIX;Profil montażowy perforowany 30x30x1,5 L-3000 ;9,09;7,90;Stan towaru powyżej ilości minimalnej;258,00;mb;TP;258,00;100,50;;0,00;0,00;0,00;2 345,22
  PREFIX 41X41X2,0 L-3000;Profil montażowy perforowany 41x41x2,0 L-3000 ;17,25;15,00;Stan towaru powyżej ilości minimalnej;240,00;mb;TP;240,00;25,50;;0,00;0,00;300,00;4 140,00
-INTERFIX 41X41X2,0 L-3000;Profil montażowy perforowany 41x41x2,0 L-3000 ;19,36;14,00;Stan towaru poniżej ilości minimalnej;117,00;mb;TP;108,00;192,00;;9,00;0,00;1 134,00;2 265,12
+INTERFIX 41X41X2,0 L-3000;Profil montażowy perforowany 41x41x2,0 L-3000 ;19,36;14,00;Stan towaru poniżej ilości minimalnej;102,00;mb;TP;93,00;192,00;;9,00;0,00;1 134,00;1 974,72
 PROFIL 30X16X1,5 3MB NICZUK;Profil montażowy TYP C1,5 30x16X1,5 L-3000 niczuk;35,37;30,65;Stan towaru powyżej ilości minimalnej;4,00;SZT;TP;4,00;0,00;;0,00;0,00;0,00;141,48
 PROFIL WSUWANY PWQ;Profil wsuwany PWQ;6,60;3,90;Stan towaru powyżej ilości minimalnej;107,50;mb;TP;107,50;27,50;Profil wsuwany PWQ.jpg;0,00;0,00;100,00;709,50
 PRÓBNIK 162MM WURTH;Próbnik elektryczny 162mm Wurth;32,40;25,00;Stan towaru powyżej ilości minimalnej;1,00;SZT;TP;1,00;0,00;;0,00;0,00;0,00;32,40
@@ -687,7 +686,7 @@ ALUDUCT315;Przewód elastyczny nieizolowany Aluduct 315 mm;9,60;6,91;Stan towaru
 PRZEWÓD OWY 5X1 500V;Przewód OWY 5x1 500V;3,68;3,20;Stan towaru powyżej ilości minimalnej;200,00;mb;TP;200,00;0,00;;0,00;0,00;0,00;736,00
 PRZEWÓD SKROPLINOWY 6X9MM 50MB;Przewód skroplinowy 6x9mm - 50mb;75,35;68,50;Stan towaru powyżej ilości minimalnej;1,00;SZT;TP;1,00;0,00;;0,00;0,00;0,00;75,35
 PRZEWÓD SKROPLINOWY 6X9MM 30MB ;Przewód skroplinowy 6x9mm zbrojony - 30mb;69,00;57,50;Stan towaru powyżej ilości minimalnej;2,00;SZT;TP;2,00;0,00;;0,00;0,00;0,00;138,00
-PRZEWÓD SOL-FLEX 50;Przewód wentylacyjny SOL-FLEX Ag fi 50mm 50mb;188,37;163,80;Stan towaru powyżej ilości minimalnej;5,00;SZT;TP;5,00;0,00;Przewód do rekuperacji 50-75.jpeg;0,00;0,00;0,00;941,85
+PRZEWÓD SOL-FLEX 50;Przewód wentylacyjny SOL-FLEX Ag fi 50mm 50mb;188,37;163,80;Stan towaru powyżej ilości minimalnej;4,00;SZT;TP;4,00;0,00;Przewód do rekuperacji 50-75.jpeg;0,00;0,00;0,00;753,48
 PRZEWÓD SOL-FLEX 75;Przewód wentylacyjny SOL-FLEX Ag fi 75mm 50mb;251,85;290,24;Stan towaru powyżej ilości minimalnej;5,00;SZT;TP;5,00;3,00;Przewód do rekuperacji 50-75.jpeg;0,00;0,00;0,00;1 259,25
 PRZEWÓD YDY 3X1.5 ŻO;Przewód YDY 3x1.5 żo 450/750V;2,83;2,57;Stan towaru powyżej ilości minimalnej;200,00;mb;TP;200,00;0,00;;0,00;0,00;0,00;566,00
 PRZEWÓD YDY 3X2.5 ŻO;Przewód YDY 3x2.5 żo 450/750V;4,17;3,79;Stan towaru powyżej ilości minimalnej;200,00;mb;TP;200,00;0,00;;0,00;0,00;0,00;834,00
@@ -721,15 +720,15 @@ RCT-160/125;Redukcja wentylacyjna RCT-160/125;6,16;4,62;Stan towaru powyżej ilo
 RCT-180/160 (CN);Redukcja wentylacyjna RCT-180/160;9,94;0,01;Stan towaru powyżej ilości minimalnej;74,00;SZT;TZ;74,00;0,00;Redukcja wentylacyjna tłoczona.jpg;0,00;0,00;0,00;735,56
 RCT-200/100;Redukcja wentylacyjna RCT-200/100;11,52;0,01;Stan towaru powyżej ilości minimalnej;517,00;SZT;TP;517,00;2,00;;0,00;0,00;0,00;5 955,84
 RCT-200/125;Redukcja wentylacyjna RCT-200/125;10,04;0,01;Stan towaru powyżej ilości minimalnej;152,00;SZT;TP;152,00;9,50;Redukcja wentylacyjna tłoczona.jpg;0,00;0,00;30,00;1 526,08
-RCT-200/160;Redukcja wentylacyjna RCT-200/160;10,19;7,12;Stan towaru poniżej ilości minimalnej;39,00;SZT;TP;37,00;52,00;Redukcja wentylacyjna tłoczona.jpg;2,00;0,00;108,00;397,41
+RCT-200/160;Redukcja wentylacyjna RCT-200/160;10,19;7,12;Stan towaru poniżej ilości minimalnej;39,00;SZT;TP;37,00;52,00;Redukcja wentylacyjna tłoczona.jpg;2,00;0,00;164,00;397,41
 RCT-250/100;Redukcja wentylacyjna RCT-250/100;23,41;15,61;Stan towaru powyżej ilości minimalnej;5,00;SZT;TP;5,00;0,50;Redukcja wentylacyjna tłoczona.jpg;0,00;0,00;3,00;117,05
 RCT-250/125;Redukcja wentylacyjna RCT-250/125;18,48;15,40;Stan towaru powyżej ilości minimalnej;36,00;SZT;TP;36,00;2,00;Redukcja wentylacyjna tłoczona.jpg;0,00;0,00;0,00;665,28
 RCT-250/160;Redukcja wentylacyjna RCT-250/160;12,65;0,01;Stan towaru powyżej ilości minimalnej;11,00;SZT;TP;11,00;1,00;Redukcja wentylacyjna tłoczona.jpg;0,00;0,00;0,00;139,15
-RCT-250/200;Redukcja wentylacyjna RCT-250/200;12,12;9,09;Stan towaru powyżej ilości minimalnej;51,00;SZT;TP;51,00;36,00;Redukcja wentylacyjna tłoczona.jpg;0,00;0,00;80,00;618,12
+RCT-250/200;Redukcja wentylacyjna RCT-250/200;12,12;9,09;Stan towaru powyżej ilości minimalnej;49,00;SZT;TP;49,00;36,00;Redukcja wentylacyjna tłoczona.jpg;0,00;0,00;110,00;593,88
 RCT-280/200;Redukcja wentylacyjna RCT-280/200;26,64;0,01;Stan towaru powyżej ilości minimalnej;1,00;SZT;TP;1,00;0,00;;0,00;0,00;0,00;26,64
 RCT-280/250;Redukcja wentylacyjna RCT-280/250;30,00;19,58;Stan towaru powyżej ilości minimalnej;3,00;SZT;TP;3,00;0,00;;0,00;0,00;0,00;90,00
 RCT-315/160;Redukcja wentylacyjna RCT-315/160;23,14;0,01;Stan towaru powyżej ilości minimalnej;644,00;SZT;TP;644,00;7,50;Redukcja wentylacyjna tłoczona.jpg;0,00;0,00;0,00;14 902,16
-RCT-315/200;Redukcja wentylacyjna RCT-315/200;19,38;15,02;Stan towaru powyżej ilości minimalnej;48,00;SZT;TP;48,00;3,00;Redukcja wentylacyjna tłoczona.jpg;0,00;0,00;0,00;930,24
+RCT-315/200;Redukcja wentylacyjna RCT-315/200;19,38;15,02;Stan towaru powyżej ilości minimalnej;46,00;SZT;TP;46,00;3,00;Redukcja wentylacyjna tłoczona.jpg;0,00;0,00;0,00;891,48
 RCT-315/225;Redukcja wentylacyjna RCT-315/225;28,24;0,01;Stan towaru powyżej ilości minimalnej;1,00;SZT;TP;1,00;0,00;;0,00;0,00;0,00;28,24
 RCT-355/160;Redukcja wentylacyjna RCT-355/160;36,77;0,01;Stan towaru powyżej ilości minimalnej;1,00;SZT;TP;1,00;0,00;Redukcja wentylacyjna tłoczona.jpg;0,00;0,00;0,00;36,77
 RCT-355/200;Redukcja wentylacyjna RCT-355/200;28,75;23,00;Stan towaru powyżej ilości minimalnej;1,00;SZT;TP;1,00;0,50;Redukcja wentylacyjna tłoczona.jpg;0,00;0,00;5,00;28,75
@@ -737,7 +736,7 @@ RCT-355/250;Redukcja wentylacyjna RCT-355/250;30,00;25,00;Stan towaru powyżej i
 RCT-355/315;Redukcja wentylacyjna RCT-355/315;27,60;23,00;Stan towaru powyżej ilości minimalnej;7,00;SZT;TP;7,00;0,50;Redukcja wentylacyjna tłoczona.jpg;0,00;0,00;21,00;193,20
 RCT-400/200;Redukcja wentylacyjna RCT-400/200;48,60;36,00;Stan towaru powyżej ilości minimalnej;3,00;SZT;TP;3,00;0,00;Redukcja wentylacyjna tłoczona.jpg;0,00;0,00;8,00;145,80
 RCT-400/250;Redukcja wentylacyjna RCT-400/250;45,60;35,00;Stan towaru poniżej ilości minimalnej;2,00;SZT;TP;2,00;3,00;Redukcja wentylacyjna tłoczona.jpg;0,00;0,00;5,00;91,20
-RCT-400/315;Redukcja wentylacyjna RCT-400/315;42,50;34,00;Stan towaru powyżej ilości minimalnej;8,00;SZT;TP;8,00;0,00;;0,00;0,00;44,00;340,00
+RCT-400/315;Redukcja wentylacyjna RCT-400/315;42,50;34,00;Stan towaru powyżej ilości minimalnej;7,00;SZT;TP;7,00;0,00;;0,00;0,00;44,00;297,50
 RCT-400/315X;Redukcja wentylacyjna RCT-400/315 nierdzewna;105,43;0,01;Stan towaru powyżej ilości minimalnej;1,00;SZT;TP;1,00;0,00;;0,00;0,00;0,00;105,43
 RCT-450/200;Redukcja wentylacyjna RCT-450/200;57,69;38,00;Stan towaru powyżej ilości minimalnej;4,00;SZT;TP;4,00;0,50;Redukcja wentylacyjna tłoczona.jpg;0,00;0,00;3,00;230,76
 RCT-450/250;Redukcja wentylacyjna RCT-450/250;51,25;0,01;Stan towaru powyżej ilości minimalnej;4,00;SZT;TP;4,00;0,00;Redukcja wentylacyjna tłoczona.jpg;0,00;0,00;2,00;205,00
@@ -777,14 +776,14 @@ SPIRO125P40(1,5MB);Rura Spiro SPR-125 (1,5 mb);14,53;11,04;Stan towaru powyżej 
 SPIRO125P40;Rura Spiro SPR-125 (3 mb);25,05;22,08;Stan towaru poniżej ilości minimalnej;227,00;SZT;TZ;227,00;472,00;spiro.png;0,00;0,00;845,00;5 686,35
 SPIRO125P40 L-300;Rura Spiro SPR-125 L-300;5,07;2,40;Stan towaru poniżej ilości minimalnej;432,00;SZT;TZ;432,00;756,00;spiro.png;0,00;0,00;1 296,00;2 190,24
 SPIRO160P40(1,5MB);Rura Spiro SPR-160 (1,5 mb);17,98;13,92;Stan towaru powyżej ilości minimalnej;205,00;SZT;TZ;205,00;150,00;;0,00;0,00;214,00;3 685,90
-SPIRO160P40;Rura Spiro SPR-160 (3 mb);31,95;27,36;Stan towaru poniżej ilości minimalnej;292,00;SZT;TZ;292,00;504,50;spiro.png;0,00;0,00;921,00;9 329,40
-SPIRO200P40(1,5MB);Rura Spiro SPR-200 (1,5 mb);21,75;17,28;Stan towaru poniżej ilości minimalnej;44,00;SZT;TZ;44,00;131,00;;0,00;0,00;246,00;957,00
-SPIRO200P40;Rura Spiro SPR-200 (3 mb);39,50;34,56;Stan towaru poniżej ilości minimalnej;153,00;SZT;TZ;153,00;516,00;spiro.png;0,00;0,00;1 027,00;6 043,50
+SPIRO160P40;Rura Spiro SPR-160 (3 mb);31,95;27,36;Stan towaru poniżej ilości minimalnej;272,00;SZT;TZ;272,00;504,50;spiro.png;0,00;0,00;921,00;8 690,40
+SPIRO200P40(1,5MB);Rura Spiro SPR-200 (1,5 mb);21,75;17,28;Stan towaru poniżej ilości minimalnej;37,00;SZT;TZ;37,00;131,00;;0,00;0,00;246,00;804,75
+SPIRO200P40;Rura Spiro SPR-200 (3 mb);39,50;34,56;Stan towaru poniżej ilości minimalnej;272,00;SZT;TZ;272,00;516,00;spiro.png;0,00;0,00;1 027,00;10 744,00
 SPIRO225P40;Rura Spiro SPR-225 (3 mb);55,20;37,44;Stan towaru poniżej ilości minimalnej;1,00;SZT;TZ;1,00;53,50;spiro.png;0,00;0,00;97,00;55,20
-SPIRO250P45(1,5MB);Rura Spiro SPR-250 (1,5 mb);29,60;22,70;Stan towaru powyżej ilości minimalnej;2,00;SZT;TZ;2,00;2,00;spiro.png;0,00;0,00;0,00;59,20
-SPIRO250P45;Rura Spiro SPR-250 (3 mb);55,20;45,39;Stan towaru powyżej ilości minimalnej;156,00;SZT;TZ;156,00;11,50;spiro.png;0,00;0,00;0,00;8 611,20
-SPIRO315P45(1,5MB);Rura Spiro SPR-315 (1,5 mb);36,75;28,48;Stan towaru powyżej ilości minimalnej;28,00;SZT;TZ;27,00;1,00;spiro.png;1,00;0,00;0,00;1 029,00
-SPIRO315P45;Rura Spiro SPR-315 (3 mb);69,50;56,51;Stan towaru poniżej ilości minimalnej;28,00;SZT;TZ;28,00;131,00;spiro.png;0,00;0,00;223,00;1 946,00
+SPIRO250P45(1,5MB);Rura Spiro SPR-250 (1,5 mb);29,60;22,70;Stan towaru powyżej ilości minimalnej;36,00;SZT;TZ;36,00;2,00;spiro.png;0,00;0,00;0,00;1 065,60
+SPIRO250P45;Rura Spiro SPR-250 (3 mb);55,20;45,39;Stan towaru powyżej ilości minimalnej;180,00;SZT;TZ;180,00;11,50;spiro.png;0,00;0,00;0,00;9 936,00
+SPIRO315P45(1,5MB);Rura Spiro SPR-315 (1,5 mb);36,75;28,48;Stan towaru powyżej ilości minimalnej;29,00;SZT;TZ;28,00;1,00;spiro.png;1,00;0,00;0,00;1 065,75
+SPIRO315P45;Rura Spiro SPR-315 (3 mb);69,50;56,52;Stan towaru poniżej ilości minimalnej;36,00;SZT;TZ;36,00;131,00;spiro.png;0,00;0,00;223,00;2 502,00
 SPIRO355P50(1,5MB);Rura Spiro SPR-355 (1,5 mb);51,55;32,93;Stan towaru powyżej ilości minimalnej;25,00;SZT;TZ;25,00;1,00;spiro.png;0,00;0,00;0,00;1 288,75
 SPIRO355P50;Rura Spiro SPR-355 (3 mb);99,11;65,86;Stan towaru powyżej ilości minimalnej;18,00;SZT;TZ;18,00;7,00;spiro.png;0,00;0,00;0,00;1 783,98
 SPIRO400P50(1,5MB);Rura Spiro SPR-400 (1,5 mb);64,94;36,71;Stan towaru powyżej ilości minimalnej;7,00;SZT;TZ;7,00;2,00;spiro.png;0,00;0,00;0,00;454,58
@@ -806,7 +805,7 @@ ILS 335-Z;Siatka-355;38,61;0,01;Stan towaru powyżej ilości minimalnej;33,00;SZ
 ILS 400-Z;Siatka-400;60,01;48,01;Stan towaru powyżej ilości minimalnej;2,00;SZT;TZ;2,00;0,00;Siatka ILS.jpg;0,00;0,00;10,00;120,02
 ILS 450-(P);Siatka-450 (P);59,00;9,63;Stan towaru powyżej ilości minimalnej;1,00;SZT;TZ;1,00;0,00;;0,00;0,00;0,00;59,00
 ILS 500-Z;Siatka-500;64,00;0,01;Stan towaru powyżej ilości minimalnej;1,00;SZT;TP;1,00;0,00;Siatka ILS.jpg;0,00;0,00;0,00;64,00
-SILIKON LAKMA UNIW;Silikon neutralny szary Lakma;12,72;10,60;Stan towaru powyżej ilości minimalnej;896,00;SZT;TP;896,00;0,00;;0,00;0,00;0,00;11 397,12
+SILIKON LAKMA UNIW;Silikon neutralny szary Lakma;12,72;10,60;Stan towaru powyżej ilości minimalnej;894,00;SZT;TP;894,00;0,00;;0,00;0,00;0,00;11 371,68
 SILNIK WENTYLATORA AIRDOG X3;Silnik wentylatora Airdog X3;0,00;0,00;Usługa;0,00;SZT;UP;0,00;0,00;;0,00;0,00;0,00;0,00
 SILNIK WENTYLATORA AIRDOG X5;Silnik wentylatora Airdog X5;0,00;0,00;Usługa;0,00;SZT;UP;0,00;0,00;;0,00;0,00;0,00;0,00
 SKRZYNKA 3-75-125;Skrzynka rozprężna 3-75-125;53,27;44,39;Stan towaru powyżej ilości minimalnej;3,00;SZT;TP;3,00;0,50;Rozdzielacz do rekuperacji.png;0,00;0,00;0,00;159,81
@@ -898,7 +897,7 @@ TOSOTFE11-24/D4(B);System zliczania energii TOSOT FE11-24/D4(B) Software;788,54;
 ŚRUBA M10X60;Śruba M10x60 ocynk;11,88;9,90;Stan towaru powyżej ilości minimalnej;25,00;kg;TP;25,00;0,00;;0,00;0,00;60,00;297,00
 ŚRUBA M6X40;Śruba M6x40;11,88;9,90;Stan towaru powyżej ilości minimalnej;10,40;kg;TP;10,40;0,00;;0,00;0,00;17,30;123,55
 ŚRUBAOC6X60;Śruba M6x60;15,00;9,90;Stan towaru powyżej ilości minimalnej;7,40;kg;TP;7,40;0,00;;0,00;0,00;50,00;111,00
-ŚRUBA M8X25;Śruba M8x25;10,20;7,90;Stan towaru poniżej ilości minimalnej;45,00;kg;TP;45,00;58,90;;0,00;0,00;480,00;459,00
+ŚRUBA M8X25;Śruba M8x25;10,20;7,90;Stan towaru poniżej ilości minimalnej;43,50;kg;TP;43,50;58,90;;0,00;0,00;480,00;443,70
 ŚRUBA M8X25 WALRAVEN;Śruba M8x25 Walraven ;0,39;0,35;Stan towaru powyżej ilości minimalnej;1 300,00;SZT;TP;1 300,00;0,00;;0,00;0,00;0,00;507,00
 ŚRUBA M8X60;Śruba M8x60 ocynk;14,40;8,90;Stan towaru powyżej ilości minimalnej;22,10;kg;TP;22,10;0,00;;0,00;0,00;9,00;318,24
 ŚR. MŁOTKOWA M8X30 WALRAVEN;Śruba młotkowa M8x30 6523803;0,90;0,82;Stan towaru powyżej ilości minimalnej;75,00;SZT;TP;75,00;0,00;;0,00;0,00;0,00;67,50
@@ -909,13 +908,13 @@ TARCZA FI 125 RECA;Tarcza fi 125 Reca;10,55;8,44;Stan towaru powyżej ilości mi
 COROPLAST 100X100 ZIMA 1530;Taśma aluminiowa Coroplast 100 mm x 100 mb zimowa 1530;69,60;58,00;Stan towaru powyżej ilości minimalnej;32,00;SZT;TP;32,00;23,00;;0,00;0,00;0,00;2 227,20
 COROPLAST 100X100 LATO 930;Taśma aluminiowa Coroplast 100mm x 100mb lato;58,56;48,80;Stan towaru powyżej ilości minimalnej;24,00;SZT;TP;24,00;0,00;;0,00;0,00;0,00;1 405,44
 COROPLAST 75X100 LATO 930;Taśma aluminiowa Coroplast 75 mm x 100 mb lato 930;42,72;35,60;Stan towaru powyżej ilości minimalnej;275,00;SZT;TP;275,00;245,00;;0,00;0,00;1 456,00;11 748,00
-COROPLAST 75X100 ZIMA 1530;Taśma aluminiowa Coroplast 75 mm x 100 mb zimowa 1530;52,37;43,50;Stan towaru powyżej ilości minimalnej;300,00;SZT;TP;300,00;23,00;;0,00;0,00;724,00;15 711,00
+COROPLAST 75X100 ZIMA 1530;Taśma aluminiowa Coroplast 75 mm x 100 mb zimowa 1530;52,37;43,50;Stan towaru powyżej ilości minimalnej;299,00;SZT;TP;299,00;23,00;;0,00;0,00;724,00;15 658,63
 ZBROJONA 100X45;Taśma aluminiowa zbrojona 100 mm x 45 mb;32,00;23,93;Stan towaru powyżej ilości minimalnej;32,00;SZT;TP;32,00;4,50;;0,00;0,00;65,00;1 024,00
 ZBROJONA 50X45;Taśma aluminiowa zbrojona 50 mm x 45 mb;17,00;11,96;Stan towaru powyżej ilości minimalnej;59,00;SZT;TP;58,00;10,00;;1,00;0,00;98,00;1 003,00
-ZBROJONA 75X45;Taśma aluminiowa zbrojona 75mm x 45 mb;22,75;17,95;Stan towaru powyżej ilości minimalnej;111,00;SZT;TP;111,00;66,50;;0,00;0,00;229,00;2 525,25
+ZBROJONA 75X45;Taśma aluminiowa zbrojona 75mm x 45 mb;22,75;17,95;Stan towaru powyżej ilości minimalnej;110,00;SZT;TP;110,00;66,50;;0,00;0,00;229,00;2 502,50
 TAŚMA IZOLACYJNA WURTH 25X19;Taśma izolacyjna 25m x 19mm czarna Wurth;8,17;7,40;Stan towaru powyżej ilości minimalnej;2,00;SZT;TP;2,00;0,50;;0,00;0,00;0,00;16,34
 TAŚMA IZOLACYJNA WURTH;Taśma izolacyjna Wurth;2,76;0,01;Stan towaru powyżej ilości minimalnej;2,00;SZT;TP;2,00;0,00;;0,00;0,00;0,00;5,52
-TAŚMAKAUCZUK3X48X15;Taśma kauczukowa samoprzylepna 3mm x 48mm x 15m;20,00;14,98;Stan towaru powyżej ilości minimalnej;48,00;SZT;TP;48,00;3,50;Taśma Kauczukowa.jpg;0,00;0,00;0,00;960,00
+TAŚMAKAUCZUK3X48X15;Taśma kauczukowa samoprzylepna 3mm x 48mm x 15m;20,00;14,98;Stan towaru powyżej ilości minimalnej;46,00;SZT;TP;46,00;3,50;Taśma Kauczukowa.jpg;0,00;0,00;0,00;920,00
 TAŚMAMAL;Taśma malarska;2,69;0,01;Stan towaru powyżej ilości minimalnej;9,00;SZT;TP;9,00;0,00;;0,00;0,00;0,00;24,21
 TAŚMAPERF17-06;Taśma perforowana 17-06 (25mb);17,13;13,70;Stan towaru powyżej ilości minimalnej;17,00;SZT;TP;17,00;1,00;;0,00;0,00;85,00;291,21
 TAŚMAPERF25-08;Taśma perforowana 25-08 (25mb);25,80;18,90;Stan towaru powyżej ilości minimalnej;4,00;SZT;TP;4,00;2,50;;0,00;0,00;25,00;103,20
@@ -946,7 +945,7 @@ TO315-P L600 (P);"Tłumik akustyczny okrągły TO-315 L600 (P)
 AKUFLEX 100/1,2;Tłumik elastyczny fi 100 L-1200 AKUFLEX;98,44;85,60;Stan towaru powyżej ilości minimalnej;4,00;SZT;TP;4,00;1,00;Tłumik elastyczny Akuflex.jpeg;0,00;0,00;0,00;393,76
 AKUFLEX 125/1,2;Tłumik elastyczny fi 125 L-1200 AKUFLEX;116,15;86,10;Stan towaru powyżej ilości minimalnej;6,00;SZT;TP;6,00;0,00;Tłumik elastyczny Akuflex.jpeg;0,00;0,00;7,00;696,90
 AKUFLEX 125/0,6;Tłumik elastyczny fi 125 L-600 AKUFLEX;84,76;69,12;Stan towaru powyżej ilości minimalnej;3,00;SZT;TP;3,00;0,50;Tłumik elastyczny Akuflex.jpeg;0,00;0,00;5,00;254,28
-AKUFLEX 160/1,2;Tłumik elastyczny fi 160 L-1200 AKUFLEX;109,14;94,90;Stan towaru powyżej ilości minimalnej;11,00;SZT;TP;11,00;0,00;Tłumik elastyczny Akuflex.jpeg;0,00;0,00;35,00;1 200,54
+AKUFLEX 160/1,2;Tłumik elastyczny fi 160 L-1200 AKUFLEX;109,14;94,90;Stan towaru powyżej ilości minimalnej;9,00;SZT;TP;9,00;0,00;Tłumik elastyczny Akuflex.jpeg;0,00;0,00;35,00;982,26
 AKUFLEX 160/0,6;Tłumik elastyczny fi 160 L-600 AKUFLEX;106,15;83,07;Stan towaru powyżej ilości minimalnej;6,00;SZT;TP;6,00;1,50;Tłumik elastyczny Akuflex.jpeg;0,00;0,00;18,00;636,90
 AKUFLEX 200/1,2;Tłumik elastyczny fi 200 L-1200 AKUFLEX;179,26;149,38;Stan towaru powyżej ilości minimalnej;8,00;SZT;TP;8,00;2,50;Tłumik elastyczny Akuflex.jpeg;0,00;0,00;11,00;1 434,08
 AKUFLEX 200/0,6;Tłumik elastyczny fi 200 L-600 AKUFLEX;128,57;111,80;Stan towaru powyżej ilości minimalnej;7,00;SZT;TP;7,00;0,00;Tłumik elastyczny Akuflex.jpeg;0,00;0,00;0,00;899,99
@@ -1038,19 +1037,19 @@ UCHWYT DO GROTÓW 8MM WURTH;Uchwyt do grotów 8mm Wurth;13,04;11,35;Stan towaru 
 UCHWYTPVC1/2 NIBCO;"Uchwyt PVC 1/2"" Nibco";0,84;0,73;Stan towaru powyżej ilości minimalnej;340,00;SZT;TP;340,00;0,00;;0,00;0,00;84,00;285,60
 UCHWYTPVC3/4 NIBCO;"Uchwyt PVC 3/4"" Nibco";1,06;0,79;Stan towaru powyżej ilości minimalnej;90,00;SZT;TP;90,00;0,00;;0,00;0,00;50,00;95,40
 UCHWYT G2 41/62/82;Uchwyt ścienny G2 41/62/82 Walraven;23,59;21,30;Stan towaru powyżej ilości minimalnej;19,00;SZT;TP;19,00;0,00;;0,00;0,00;0,00;448,21
-USZCZKAN7X10;Uszczelka do kanałów polliuretanowa 7/10 (50mb);0,37;0,25;Stan towaru powyżej ilości minimalnej;3 150,00;mb;TP;3 150,00;1 575,00;;0,00;0,00;32 400,00;1 165,50
+USZCZKAN7X10;Uszczelka do kanałów polliuretanowa 7/10 (50mb);0,37;0,25;Stan towaru powyżej ilości minimalnej;3 000,00;mb;TP;3 000,00;1 575,00;;0,00;0,00;32 400,00;1 110,00
 USZCZELKA SOL-FLEX 75;Uszczelka do przewodów SOL-FLEX Ø75mm;1,42;1,18;Stan towaru powyżej ilości minimalnej;58,00;Szt.;TP;58,00;13,00;Uszczelka solflex.jpg;0,00;0,00;20,00;82,36
-USZCZELNIACZ DEKARSKI BEZB;Uszczelniacz dekarski bezbarwny;23,99;15,90;Stan towaru powyżej ilości minimalnej;3,00;SZT;TP;3,00;1,50;;0,00;0,00;0,00;71,97
+USZCZELNIACZ DEKARSKI BEZB;Uszczelniacz dekarski bezbarwny;23,99;15,90;Stan towaru poniżej ilości minimalnej;1,00;SZT;TP;1,00;1,50;;0,00;0,00;0,00;23,99
 VESBO NIBCO NOŻYCE;VESBO Nożyce do nibco 42mm;49,79;41,49;Stan towaru powyżej ilości minimalnej;3,00;SZT;TP;3,00;0,00;;0,00;0,00;0,00;149,37
 VIBRATEK SB-MM AMORTYZATOR DRGAŃ 1170/M10;VibraTek SB-MM amortyzator drgań 1170/M10;10,75;9,77;Stan towaru powyżej ilości minimalnej;2,00;SZT;TP;2,00;0,00;;0,00;0,00;0,00;21,50
-VENTILAM ALU PLUS 20MM;Wełna mineralna samoprzylepna Ventilam Alu Plus 20mm (12m2);23,15;20,13;Stan towaru powyżej ilości minimalnej;1 332,00;m.kw;TP;1 332,00;408,00;Ventilam z klejem.JPG;0,00;0,00;6 117,00;30 835,80
+VENTILAM ALU PLUS 20MM;Wełna mineralna samoprzylepna Ventilam Alu Plus 20mm (12m2);23,15;20,13;Stan towaru powyżej ilości minimalnej;1 296,00;m.kw;TP;1 296,00;408,00;Ventilam z klejem.JPG;0,00;0,00;6 117,00;30 002,40
 VENTILAM ALU PLUS 30MM;Wełna mineralna samoprzylepna Ventilam Alu Plus 30mm (8m2);25,96;22,57;Stan towaru poniżej ilości minimalnej;904,00;m.kw;TP;880,00;932,00;Ventilam z klejem.JPG;24,00;0,00;7 177,00;23 467,84
-VENTILAM ALU PLUS 40MM;Wełna mineralna samoprzylepna Ventilam Alu Plus 40mm (6m2);32,21;28,01;Stan towaru powyżej ilości minimalnej;372,00;m.kw;TP;354,00;81,50;Ventilam z klejem.JPG;18,00;0,00;3 492,00;11 982,12
-VENTILAM ALU PLUS 50MM;Wełna mineralna samoprzylepna Ventilam Alu Plus 50mm (5m2);37,15;32,30;Stan towaru powyżej ilości minimalnej;245,00;m.kw;TP;245,00;170,00;Ventilam z klejem.JPG;0,00;0,00;2 517,00;9 101,75
+VENTILAM ALU PLUS 40MM;Wełna mineralna samoprzylepna Ventilam Alu Plus 40mm (6m2);32,21;28,01;Stan towaru powyżej ilości minimalnej;366,00;m.kw;TP;348,00;81,50;Ventilam z klejem.JPG;18,00;0,00;3 492,00;11 788,86
+VENTILAM ALU PLUS 50MM;Wełna mineralna samoprzylepna Ventilam Alu Plus 50mm (5m2);37,15;32,30;Stan towaru powyżej ilości minimalnej;235,00;m.kw;TP;235,00;170,00;Ventilam z klejem.JPG;0,00;0,00;2 517,00;8 730,25
 VENTILAM ALU 20MM;Wełna mineralna Ventilam Alu 20mm (14,4m2);13,27;11,54;Stan towaru powyżej ilości minimalnej;1 051,20;m.kw;TP;1 051,20;979,20;Ventilam zbez kleju.JPG;0,00;0,00;3 715,20;13 949,42
-VENTILAM ALU 30MM;Wełna mineralna Ventilam Alu 30mm (9.6m2);18,16;14,73;Stan towaru powyżej ilości minimalnej;403,20;m.kw;TP;403,20;196,80;Ventilam zbez kleju.JPG;0,00;0,00;720,00;7 322,11
+VENTILAM ALU 30MM;Wełna mineralna Ventilam Alu 30mm (9.6m2);18,16;14,73;Stan towaru powyżej ilości minimalnej;393,60;m.kw;TP;393,60;196,80;Ventilam zbez kleju.JPG;0,00;0,00;720,00;7 147,78
 VENTILAM ALU 40MM;Wełna mineralna Ventilam Alu 40mm (7.2m2);20,82;18,10;Stan towaru powyżej ilości minimalnej;180,00;m.kw;TP;180,00;31,90;Ventilam zbez kleju.JPG;0,00;0,00;1 886,40;3 747,60
-VENTILAM ALU 50MM;Wełna mineralna Ventilam Alu 50mm (6m2);24,79;21,56;Stan towaru powyżej ilości minimalnej;372,00;m.kw;TP;372,00;60,00;Ventilam zbez kleju.JPG;0,00;0,00;732,00;9 221,88
+VENTILAM ALU 50MM;Wełna mineralna Ventilam Alu 50mm (6m2);24,79;21,56;Stan towaru powyżej ilości minimalnej;366,00;m.kw;TP;366,00;60,00;Ventilam zbez kleju.JPG;0,00;0,00;732,00;9 073,14
 VENTILAM ALU 60MM;Wełna mineralna Ventilam Alu 60mm (4,8m2);30,08;26,16;Stan towaru powyżej ilości minimalnej;4,80;m.kw;TP;4,80;0,00;;0,00;0,00;0,00;144,38
 ARIL 100 ECO;Wentylator kanałowy aRil 100 ECO;98,40;82,00;Stan towaru powyżej ilości minimalnej;12,00;SZT;TP;12,00;2,50;;0,00;0,00;0,00;1 180,80
 ARIL 125 ECO;Wentylator kanałowy aRil 125 ECO;109,46;91,22;Stan towaru powyżej ilości minimalnej;6,00;SZT;TP;6,00;2,50;;0,00;0,00;0,00;656,76
@@ -1152,7 +1151,7 @@ ZAŚLEPKA PROFILA 30X30;Zaślepka Profila 30x30;0,84;0,42;Stan towaru powyżej i
 ZAŚLEPKA PROFILA 4,X4,1;Zaślepka Profila 41x41;1,08;0,73;Stan towaru powyżej ilości minimalnej;252,00;SZT;TP;252,00;0,00;;0,00;0,00;0,00;272,16
 ZAŚLEPKA ZF75;Zaślepka przewodów flex 75;3,62;3,02;Stan towaru powyżej ilości minimalnej;66,00;SZT;TP;66,00;0,00;;0,00;0,00;0,00;238,92
 ZAWIESZENIE TYP Z  NICZUK;Zawieszenie kanałów wentylacyjnych typ Z niczuk;0,88;0,80;Stan towaru powyżej ilości minimalnej;53,00;SZT;TP;53,00;0,00;;0,00;0,00;0,00;46,64
-ZAWIESZENIE-L;Zawieszenie kanałów wentylacyjnych typu L;1,14;0,77;Stan towaru poniżej ilości minimalnej;308,00;SZT;TP;308,00;341,50;;0,00;0,00;0,00;351,12
+ZAWIESZENIE-L;Zawieszenie kanałów wentylacyjnych typu L;1,14;0,77;Stan towaru poniżej ilości minimalnej;298,00;SZT;TP;298,00;341,50;;0,00;0,00;0,00;339,72
 ZAWIESZENIE-V;Zawieszenie kanałów wentylacyjnych typu V;1,07;0,89;Stan towaru powyżej ilości minimalnej;924,00;SZT;TP;924,00;17,50;;0,00;0,00;1 000,00;988,68
 ZAWIESZENIE-Z (CN);Zawieszenie kanałów wentylacyjnych typu Z (opakowanie 100 sztuk);68,00;0,01;Stan towaru powyżej ilości minimalnej;16,18;opk;TP;16,18;0,00;;0,00;0,00;0,00;1 100,24
 ZAWIESZENIEKONIKM10;"Zawieszenie typu ""konik"" M10";2,70;2,05;Stan towaru powyżej ilości minimalnej;344,00;SZT;TP;344,00;0,00;;0,00;0,00;0,00;928,80
@@ -1162,20 +1161,20 @@ ZW-125X;Zawór nawiewno-wywiewny chromoniklowany ZW-125X;33,60;27,50;Stan towaru
 ZW-160X (CN);Zawór nawiewno-wywiewny chromoniklowany ZW-160X;46,70;25,08;Stan towaru powyżej ilości minimalnej;120,00;SZT;TP;120,00;0,00;Zawór chromoniklowy.png;0,00;0,00;0,00;5 604,00
 ZW-200X (CN);Zawór nawiewno-wywiewny chromoniklowany ZW-200X;70,00;40,75;Stan towaru powyżej ilości minimalnej;54,00;SZT;TP;54,00;0,00;Zawór chromoniklowy.png;0,00;0,00;0,00;3 780,00
 ZN-100 (CN);Zawór wentylacyjny nawiewny ZN-100;5,28;0,01;Stan towaru powyżej ilości minimalnej;97,00;SZT;TP;97,00;76,50;Zawór nawiewny 9010.jpg;0,00;0,00;1,00;512,16
-ZN-125;Zawór wentylacyjny nawiewny ZN-125;7,58;5,37;Stan towaru powyżej ilości minimalnej;276,00;SZT;TP;276,00;49,50;Zawór nawiewny 9010.jpg;0,00;0,00;1 021,00;2 092,08
+ZN-125;Zawór wentylacyjny nawiewny ZN-125;7,58;5,37;Stan towaru powyżej ilości minimalnej;275,00;SZT;TP;275,00;49,50;Zawór nawiewny 9010.jpg;0,00;0,00;1 021,00;2 084,50
 ZN-150;"Zawór wentylacyjny nawiewny ZN-150
 ";11,34;0,01;Stan towaru powyżej ilości minimalnej;59,00;SZT;TP;59,00;0,00;;0,00;0,00;0,00;669,06
-ZN-160;Zawór wentylacyjny nawiewny ZN-160;11,02;9,18;Stan towaru powyżej ilości minimalnej;13,00;SZT;TP;13,00;0,00;;0,00;0,00;191,00;143,26
+ZN-160;Zawór wentylacyjny nawiewny ZN-160;11,02;9,18;Stan towaru powyżej ilości minimalnej;12,00;SZT;TP;12,00;0,00;;0,00;0,00;226,00;132,24
 ZN-200;Zawór wentylacyjny nawiewny ZN-200;14,98;10,85;Stan towaru powyżej ilości minimalnej;34,00;SZT;TP;34,00;0,00;;0,00;0,00;229,00;509,32
 ZN-250 (CN);Zawór wentylacyjny nawiewny ZN-250;23,40;0,01;Stan towaru powyżej ilości minimalnej;31,00;SZT;TP;31,00;4,00;Zawór nawiewny 9010.jpg;0,00;0,00;0,00;725,40
 ZN-80;Zawór wentylacyjny nawiewny ZN-80;5,40;0,01;Stan towaru powyżej ilości minimalnej;55,00;SZT;TP;55,00;0,00;Zawór nawiewny 9010.jpg;0,00;0,00;35,00;297,00
-ZW-100;Zawór wentylacyjny wywiewny ZW-100;5,28;3,98;Stan towaru poniżej ilości minimalnej;66,00;SZT;TP;66,00;99,50;Zawór wywiewny.PNG;0,00;0,00;924,00;348,48
+ZW-100;Zawór wentylacyjny wywiewny ZW-100;5,28;3,98;Stan towaru poniżej ilości minimalnej;66,00;SZT;TP;66,00;99,50;Zawór wywiewny.PNG;0,00;0,00;1 064,00;348,48
 ZW-125;Zawór wentylacyjny wywiewny ZW-125;7,58;5,37;Stan towaru powyżej ilości minimalnej;287,00;SZT;TP;287,00;115,00;Zawór wywiewny.PNG;0,00;0,00;3 055,00;2 175,46
 ZW-150;"Zawór wentylacyjny wywiewny ZW-150
 ";11,34;0,01;Stan towaru powyżej ilości minimalnej;63,00;SZT;TP;63,00;0,00;;0,00;0,00;0,00;714,42
 ZW-160;"Zawór wentylacyjny wywiewny ZW-160
-";11,02;9,18;Stan towaru powyżej ilości minimalnej;25,00;SZT;TP;25,00;0,00;;0,00;0,00;84,00;275,50
-ZW -200;Zawór wentylacyjny wywiewny ZW-200;13,86;10,85;Stan towaru powyżej ilości minimalnej;77,00;SZT;TP;77,00;0,00;;0,00;0,00;165,00;1 067,22
+";11,02;9,18;Stan towaru powyżej ilości minimalnej;24,00;SZT;TP;24,00;0,00;;0,00;0,00;119,00;264,48
+ZW -200;Zawór wentylacyjny wywiewny ZW-200;13,86;10,85;Stan towaru powyżej ilości minimalnej;76,00;SZT;TP;76,00;0,00;;0,00;0,00;165,00;1 053,36
 ZW-250(CN);Zawór wentylacyjny wywiewny ZW-250;23,40;0,01;Stan towaru powyżej ilości minimalnej;156,00;SZT;TP;156,00;0,50;Zawór wywiewny.PNG;0,00;0,00;5,00;3 650,40
 ZW-80;Zawór wentylacyjny wywiewny ZW-80;4,56;0,01;Stan towaru powyżej ilości minimalnej;27,00;SZT;TP;27,00;0,00;;0,00;0,00;35,00;123,12
 ZESTAW BITÓW WURTH;Zestaw bitów 17el. Wurth;78,00;65,00;Stan towaru powyżej ilości minimalnej;1,00;SZT;TP;1,00;0,50;;0,00;0,00;0,00;78,00
@@ -1199,6 +1198,5 @@ LDB-BE 41X2X2;Złącze typ L LDB-BE 41x2x2;8,99;7,49;Stan towaru poniżej ilośc
 LDB-BE 41X2X2 45ST;Złącze typ L LDB-BE 41x2x2 45st;8,17;6,81;Stan towaru powyżej ilości minimalnej;52,00;SZT;TP;52,00;0,00;;0,00;0,00;0,00;424,84
 ZŁĄCZKA PRZEWODU FLEX 75 MM;Złączka przewodu flex 75 mm;0,00;0,00;Stan towaru powyżej ilości minimalnej;46,00;SZT;TP;46,00;0,00;;0,00;0,00;0,00;0,00
 ZŁĄCZKA REDUKCYJNA CCSR;Złączka redukcyjna do skroplin CCSR, łącznik sztywna-giętka 16mm;7,56;6,30;Stan towaru powyżej ilości minimalnej;46,00;SZT;TP;46,00;0,00;;0,00;0,00;0,00;347,76
-ZMYWACZ DO PIANY WURTH;Zmywacz do pian Wurth;22,71;19,75;Stan towaru powyżej ilości minimalnej;1,00;SZT;TP;1,00;0,00;;0,00;0,00;1,00;22,71
 ŻARNIK 500W;Żarówka halogenowa 500W (żarnik);6,50;5,20;Stan towaru powyżej ilości minimalnej;2,00;SZT;TP;2,00;0,00;;0,00;0,00;0,00;13,00
-1173;;;;;;;;;;;;;;
+1171;;;;;;;;;;;;;;
